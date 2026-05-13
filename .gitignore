@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+credentials/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Output & checkpoints (generated data)
+output/
+checkpoints/
+
+# Input data files (may contain private company lists)
+input/
+
+# IDE
+.vscode/
+.idea/
